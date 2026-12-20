@@ -93,6 +93,7 @@ Run supported AI models on your own computer or server.
 | **AnythingLLM** | AI workspace with document-chat features. | [Website](https://anythingllm.com/) |
 | **PrivateGPT** | Local document-question-answering framework. | [GitHub](https://github.com/zylon-ai/private-gpt) |
 | **Cherry Studio** | Desktop client for multiple AI providers. | [Website](https://cherry-ai.com/) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 ### 4. Open-Weight & Community Models
 
